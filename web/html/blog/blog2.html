@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bài viết 2 - Docker và Ảo hóa nhẹ</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container" style="display:flex;align-items:center;gap:12px">
+      <div class="site-brand">
+        <div class="logo">🐳</div>
+        <div>
+          <h1>Docker – Sức mạnh của Ảo hóa nhẹ</h1>
+          <div class="lead">Tips & tricks khi containerize ứng dụng</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="post-article">
+      <div class="meta">Bài viết • 2025</div>
+      <h2>🐳 Docker – Sức mạnh của Ảo hóa nhẹ</h2>
+      <img class="post-hero" src="../images/docker.png" alt="Docker Image">
+      <p>Tôi dùng Docker để giữ môi trường đồng nhất giữa máy dev và server. Quy trình thực tế mà tôi áp dụng:</p>
+      <ul>
+        <li>Viết `Dockerfile` đơn giản cho ứng dụng: chọn base image nhỏ, copy source, cài dependencies và chỉ expose port cần thiết.</li>
+        <li>Dùng multi-stage build nếu cần giảm kích thước image (build → runtime stages).</li>
+        <li>Kiểm thử image local: chạy container, kiểm tra logs và endpoints trước khi đẩy.</li>
+        <li>Dùng `docker-compose` cho môi trường dev khi cần nhiều service (app + db + cache).</li>
+        <li>Push image lên registry riêng hoặc Docker Hub, và deploy từ registry trên môi trường staging/production.</li>
+      </ul>
+      <p>Những bước này giúp quy trình triển khai đơn giản, dễ lặp lại và ít lỗi. Không cần cấu hình phức tạp lúc ban đầu — bắt đầu nhỏ và cải tiến theo nhu cầu.</p>
+      <a class="back-link" href="../index.html">← Quay lại Trang Chính</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">© 2025 MyMiniCloud</footer>
+</body>
+</html>

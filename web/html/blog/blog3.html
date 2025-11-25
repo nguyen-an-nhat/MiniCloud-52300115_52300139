@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bài viết 3 - Cloud và DevOps</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container" style="display:flex;align-items:center;gap:12px">
+      <div class="site-brand">
+        <div class="logo">☁️</div>
+        <div>
+          <h1>Cloud và DevOps</h1>
+          <div class="lead">Triển khai, giám sát và tối ưu hóa</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="post-article">
+      <div class="meta">Bài viết • 2025</div>
+      <h2>☁️ Làm chủ Cloud trong kỷ nguyên DevOps</h2>
+      <img class="post-hero" src="../images/cloud.jpg" alt="Cloud Image">
+      <p>Tôi tiếp cận Cloud và DevOps theo hướng thực tế và từng bước. Thay vì làm mọi thứ một lúc, tôi bắt đầu với các việc cơ bản:</p>
+      <ul>
+        <li>Viết một Dockerfile cho ứng dụng nhỏ, kiểm tra chạy được trên máy dev.</li>
+        <li>Dùng Docker Compose để khởi động app cùng database khi cần thử nghiệm local.</li>
+        <li>Thêm một workflow CI (ví dụ GitHub Actions) để build và chạy test tự động, sau đó push image lên registry khi pass.</li>
+        <li>Triển khai ban đầu lên một host rẻ tiền hoặc một dịch vụ container (có thể là DigitalOcean App, Azure Container Apps, hoặc VPS) — chọn theo chi phí và nhu cầu.</li>
+      </ul>
+      <p>Sau khi app ổn định, tôi thêm giám sát đơn giản: instrument ứng dụng với một client Prometheus để xuất metric, chạy Prometheus + node_exporter và tạo dashboard cơ bản trong Grafana (CPU, memory, request latency). Thiết lập một cảnh báo đơn giản (ví dụ: latency cao hoặc CPU liên tục >80%) để nhận thông báo qua email hoặc Slack.</p>
+      <p>Những bước này giúp giảm rủi ro và chi phí ban đầu. Không cần quá phức tạp ngay từ đầu — làm từng bước nhỏ, đo lường, rồi cải tiến dần.</p>
+      <a class="back-link" href="../index.html">← Quay lại Trang Chính</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">© 2025 MyMiniCloud</footer>
+</body>
+</html>
